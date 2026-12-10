@@ -26,7 +26,7 @@
 
 ## 使い始める
 
-1. 配布の zip（`fukugyo-note-v0.1.0.zip`）を「すべて展開」します。
+1. 配布の zip（`fukugyo-note-v0.1.1.zip`）を「すべて展開」します。
 2. 中の **`副業ノート.html` をダブルクリック** します（Edge・Chrome・Firefox などで開きます）。
 3. 呼び名と生まれた年を入れます。
 
@@ -46,7 +46,7 @@
 
 ```
 npm test              # 単体テスト（node --test）
-npm run release       # site/ と release/fukugyo-note-v0.1.0.zip を作る
+npm run release       # site/ と release/fukugyo-note-v0.1.1.zip を作る
 npm run e2e           # zip を展開し、ヘッドレス Chrome で file:// から3人の架空の人で一本道を最後まで進める
 npm run e2e:personas  # 同じ操作を、使ってみた記録として docs/ux_trial/ に書く
 ```
