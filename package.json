@@ -1,0 +1,21 @@
+{
+  "name": "fukugyo-note",
+  "version": "0.1.0",
+  "private": true,
+  "description": "副業ノート — 会社員の副業の確定申告を、手引きを見ながら8つの段（判定→書類→数字→出し方→作成コーナー→提出→納付・還付→保管）で終わらせる。ふるさと納税・住宅ローン控除の1年目・医療費も扱う。 通信なし。",
+  "license": "MIT",
+  "author": "proofgauge",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "build": "node core/scripts/build.js",
+    "check-build": "node core/scripts/build.js --check",
+    "demo": "node core/scripts/demo.js",
+    "release": "node core/scripts/release.js",
+    "e2e": "node core/scripts/e2e.mjs",
+    "sources": "node core/scripts/sources.js",
+    "e2e:personas": "node core/scripts/e2e-personas.mjs round-latest"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

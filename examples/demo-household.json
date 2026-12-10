@@ -1,0 +1,311 @@
+{
+ "app": "shinkoku-note",
+ "schemaVersion": 1,
+ "id": "v-demo",
+ "madeBy": "fukugyo",
+ "people": [
+  {
+   "id": "p2",
+   "label": "わたし",
+   "name": "試験 花子",
+   "relation": "self",
+   "birthYear": 1990
+  },
+  {
+   "id": "p3",
+   "label": "友だち（少額）",
+   "name": "試験 太郎",
+   "relation": "self",
+   "birthYear": 1985
+  },
+  {
+   "id": "p4",
+   "label": "友だち（パートと内職）",
+   "name": "試験 桃子",
+   "relation": "self",
+   "birthYear": 1980
+  }
+ ],
+ "filings": {
+  "2026": {
+   "p2": {
+    "profile": {
+     "pension": false,
+     "salary": true,
+     "business": false,
+     "medical": true,
+     "housing": false,
+     "hasMyna": null,
+     "device": null,
+     "submit": null
+    },
+    "sogo": null,
+    "sogoManual": false,
+    "nencho": null,
+    "salaryIncome": null,
+    "otherIncome": null,
+    "medical": [],
+    "transport": [],
+    "selfmed": [],
+    "selfmedEffort": {
+     "kinds": [],
+     "issuer": ""
+    },
+    "pension": [],
+    "socialIns": [],
+    "documents": [
+     {
+      "id": "d5",
+      "kind": "給与所得の源泉徴収票",
+      "owner": "p2",
+      "issuer": "試験商事（架空）",
+      "form": "paper",
+      "location": "",
+      "received": null,
+      "note": ""
+     }
+    ],
+    "business": null,
+    "result": {
+     "method": null,
+     "filedOn": null,
+     "refund": null,
+     "memo": ""
+    },
+    "memo": "副業は雑所得（業務）として入れる。住民税は「自分で納付」を選ぶ",
+    "locked": false,
+    "guidePrinted": false,
+    "salaries": [
+     {
+      "id": "w6",
+      "payer": "試験商事（架空）",
+      "paid": 4200000,
+      "afterDed": null,
+      "withheld": 98000,
+      "socialIns": 620000,
+      "nencho": "done"
+     }
+    ],
+    "zatsuWork": [
+     {
+      "id": "z7",
+      "payer": "みどり出版（架空）",
+      "kind": "gyomu",
+      "income": 480000,
+      "expense": 60000,
+      "withheld": 48000,
+      "useMin": false
+     }
+    ],
+    "noWork": false,
+    "retired": null,
+    "pensionAllWithheld": null,
+    "ippon": {},
+    "docChecks": {},
+    "furusato": [
+     {
+      "id": "u8",
+      "city": "あおぞら町（架空）",
+      "amount": 30000,
+      "onestop": false
+     },
+     {
+      "id": "u9",
+      "city": "ひかり村（架空）",
+      "amount": 20000,
+      "onestop": false
+     },
+     {
+      "id": "u10",
+      "city": "みどり市（架空）",
+      "amount": 40000,
+      "onestop": false
+     }
+    ],
+    "housing": "second",
+    "juminHow": "self"
+   },
+   "p3": {
+    "profile": {
+     "pension": false,
+     "salary": true,
+     "business": false,
+     "medical": true,
+     "housing": false,
+     "hasMyna": null,
+     "device": null,
+     "submit": null
+    },
+    "sogo": null,
+    "sogoManual": false,
+    "nencho": null,
+    "salaryIncome": null,
+    "otherIncome": null,
+    "medical": [],
+    "transport": [],
+    "selfmed": [],
+    "selfmedEffort": {
+     "kinds": [],
+     "issuer": ""
+    },
+    "pension": [],
+    "socialIns": [],
+    "documents": [],
+    "business": null,
+    "result": {
+     "method": null,
+     "filedOn": null,
+     "refund": null,
+     "memo": ""
+    },
+    "memo": "",
+    "locked": false,
+    "guidePrinted": false,
+    "salaries": [
+     {
+      "id": "w11",
+      "payer": "あおば電機（架空）",
+      "paid": 5000000,
+      "afterDed": null,
+      "withheld": 140000,
+      "socialIns": 730000,
+      "nencho": "done"
+     }
+    ],
+    "zatsuWork": [
+     {
+      "id": "z12",
+      "payer": "フリマ・ハンドメイド販売（架空）",
+      "kind": "gyomu",
+      "income": 150000,
+      "expense": 40000,
+      "withheld": 0,
+      "useMin": false
+     }
+    ],
+    "noWork": false,
+    "retired": null,
+    "pensionAllWithheld": null,
+    "ippon": {},
+    "docChecks": {},
+    "furusato": [
+     {
+      "id": "u13",
+      "city": "ひかり村（架空）",
+      "amount": 30000,
+      "onestop": true
+     },
+     {
+      "id": "u14",
+      "city": "あおぞら町（架空）",
+      "amount": 20000,
+      "onestop": true
+     }
+    ],
+    "housing": null,
+    "juminHow": null
+   },
+   "p4": {
+    "profile": {
+     "pension": false,
+     "salary": true,
+     "business": false,
+     "medical": true,
+     "housing": false,
+     "hasMyna": null,
+     "device": null,
+     "submit": null
+    },
+    "sogo": null,
+    "sogoManual": false,
+    "nencho": null,
+    "salaryIncome": null,
+    "otherIncome": null,
+    "medical": [
+     {
+      "id": "m15",
+      "patient": "p4",
+      "payee": "みどり整形外科（架空）",
+      "cats": {
+       "treat": true
+      },
+      "paid": 126000,
+      "reimbursed": 0,
+      "date": "2026-05-12",
+      "docId": null,
+      "note": "",
+      "catGuessed": false
+     }
+    ],
+    "transport": [],
+    "selfmed": [],
+    "selfmedEffort": {
+     "kinds": [],
+     "issuer": ""
+    },
+    "pension": [],
+    "socialIns": [],
+    "documents": [],
+    "business": null,
+    "result": {
+     "method": null,
+     "filedOn": null,
+     "refund": null,
+     "memo": ""
+    },
+    "memo": "",
+    "locked": false,
+    "guidePrinted": false,
+    "salaries": [
+     {
+      "id": "w16",
+      "payer": "みどりスーパー（架空）",
+      "paid": 400000,
+      "afterDed": null,
+      "withheld": 0,
+      "socialIns": 0,
+      "nencho": "none"
+     }
+    ],
+    "zatsuWork": [
+     {
+      "id": "z17",
+      "payer": "さくら内職センター（架空）",
+      "kind": "kanai",
+      "income": 500000,
+      "expense": 10000,
+      "withheld": 0,
+      "useMin": true
+     }
+    ],
+    "noWork": false,
+    "retired": null,
+    "pensionAllWithheld": null,
+    "ippon": {},
+    "docChecks": {},
+    "furusato": [],
+    "housing": "first",
+    "juminHow": null
+   }
+  }
+ },
+ "payees": [
+  "みどり整形外科（架空）"
+ ],
+ "trash": [],
+ "settings": {
+  "year": 2026,
+  "filer": "p2",
+  "role": "employee",
+  "mask": {
+   "mynumber": "all",
+   "secret": "all",
+   "card": "keep4"
+  },
+  "bigText": false,
+  "showAll": false,
+  "warnedShared": false,
+  "guideDetail": "short",
+  "split04": true
+ }
+}
